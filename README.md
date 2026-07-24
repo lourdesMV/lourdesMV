@@ -1,5 +1,10 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&pause=1000&color=FFFFFF&background=00000000&center=false&vCenter=true&width=750&height=90&lines=Hello+World!+I%27m+Lourdes+Moreira+%3A)&repeat=true" alt="typing"><img src="Imagen1.png" width="80" alt="cat coding">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&pause=1000&color=FFFFFF&background=00000000&center=false&vCenter=true&width=750&height=90&lines=Hello+World!+I%27m+Lourdes+Moreira+%3A)&repeat=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&pause=1000&color=000000&background=00000000&center=false&vCenter=true&width=750&height=90&lines=Hello+World!+I%27m+Lourdes+Moreira+%3A)&repeat=true">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&pause=1000&color=000000&background=00000000&center=false&vCenter=true&width=750&height=90&lines=Hello+World!+I%27m+Lourdes+Moreira+%3A)&repeat=true" alt="typing">
+</picture>
+<img src="Imagen1.png" width="80" alt="cat coding">
 </div>
 
 ---
