@@ -6,7 +6,7 @@
 
 <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mi***
 
-Soy estudiante de Licenciatura en Tecnología Digital en la Universidad Torcuato Di Tella (UTDT), con interés en el desarrollo de software, la visualización de datos y la experiencia de usuario.
+Soy estudiante de Licenciatura en Tecnología Digital en la Universidad Torcuato Di Tella (UTDT), con interés en la programación, la visualización de datos y la experiencia de usuario.
 
 Me gusta construir soluciones que combinen programación, datos y diseño, siempre buscando aprender nuevas herramientas y mejorar la forma en que las personas interactúan con la tecnología.
 
