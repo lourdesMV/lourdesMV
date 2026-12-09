@@ -12,8 +12,6 @@ Me gusta construir soluciones que combinen programación, datos y diseño, siemp
 
 En este GitHub comparto proyectos académicos y personales que reflejan mi recorrido y las tecnologías con las que trabajo.
 
-Actualmente estoy en búsqueda de mi primera experiencia profesional, donde pueda seguir creciendo, aprender de nuevos desafíos y contribuir a un equipo. 
-
 <div align="center">
 
 [![Email](https://img.shields.io/badge/-lmoreira%40mail.utdt.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lmoreira@mail.utdt.edu)
