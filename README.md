@@ -6,11 +6,11 @@
 
 <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***Sobre mi***
 
-Soy estudiante de Licenciatura en Tecnología Digital en la Universidad Torcuato Di Tella (UTDT), con interés en la programación, la visualización de datos y la experiencia de usuario.
+Soy Lourdes, estudio la Licenciatura en Tecnología Digital en la Universidad Torcuato Di Tella.
 
-Me gusta construir soluciones que combinen programación, datos y diseño, siempre buscando aprender nuevas herramientas y mejorar la forma en que las personas interactúan con la tecnología.
+Me gusta entender cómo funcionan las cosas y probar qué puedo hacer con lo que voy aprendiendo. Disfruto especialmente los proyectos donde hay un problema para resolver, distintas ideas para explorar y algo que al principio no sé cómo hacer.
 
-En este GitHub comparto proyectos académicos y personales que reflejan mi recorrido y las tecnologías con las que trabajo.
+Acá comparto algunos de los trabajos que fui haciendo durante la carrera, muchos en equipo. Hay un poco de todo: reflejan lo que aprendí, lo que me dio curiosidad y las áreas que fui conociendo
 
 <div align="center">
 
