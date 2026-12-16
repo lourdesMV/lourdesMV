@@ -53,6 +53,7 @@ Los siguientes proyectos fueron desarrollados en equipo. Algunos repositorios es
 
 #### Algoritmos, optimización y visualización
 
+- **[Reconstrucción tomográfica](https://github.com/lourdesMV/Reconstruccion-tomografica)** — Reconstrucción de imágenes a partir de mediciones mediante mínimos cuadrados, descenso por gradiente y Newton. Análisis del ruido, regularización y matrices dispersas con Python, NumPy y SciPy.
 - **[GAP: logística de ThunderPack](https://github.com/lourdesMV/GAP)** — Heurísticas constructivas, búsqueda local y Simulated Annealing en C++ para el Problema de Asignación Generalizada aplicado a logística de depósitos.
 - **[Curvas de Bézier](https://github.com/lourdesMV/TP2-Metodos-Computacionales)** — Ajuste por cuadrados mínimos e implementación de descenso por gradiente y método de Newton con Python y NumPy.
 - **[Seam Carving](https://github.com/lourdesMV/Seam-Carving)** — Redimensionado de imágenes consciente del contenido, comparando fuerza bruta, backtracking y programación dinámica en C++.
