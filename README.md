@@ -41,9 +41,19 @@ En este GitHub comparto proyectos académicos y personales que reflejan mi recor
 ---
 
 ### 📂 Proyectos
-Los podrás encontrar en mis repositorios:
 
-- **TP-FINAL_VISUA** — Visualización de datos tipo scrollytelling sobre el Holocausto "La historia que no debemos olvidar". Proyecto grupal. link: [HERE](https://francescadiiuorio.github.io/TP-FINAL_VISUA/)
-- **TP2-Metodos-Computacionales** — Ajuste de curvas de Bézier por cuadrados mínimos, con implementación de descenso por gradiente y método de Newton. Proyecto grupal. link: [HERE](https://github.com/lourdesMV/TP2-Metodos-Computacionales)
-- **Seam-Carving** — Redimensionado de imágenes consciente del contenido, comparando fuerza bruta, backtracking y programación dinámica. Proyecto grupal. link: [HERE](https://github.com/lourdesMV/Seam-Carving)
-- **GAP** — Heurísticas y metaheurísticas (Simulated Annealing, GRASP) para el Problema de Asignación Generalizada aplicado a logística de depósitos. Proyecto grupal. link: [HERE](https://github.com/lourdesMV/GAP)
+Los siguientes proyectos fueron desarrollados en equipo. Algunos repositorios están en las cuentas de mis compañeras y compañeros.
+
+#### Inteligencia artificial y machine learning
+
+- **[Agente verificable sobre datos de los Mundiales](https://github.com/jazminsued/proyecto-final-agente)** — Agente desarrollado en Python sin frameworks de agentes, con un LLM local mediante Ollama, herramientas sobre SQLite, validación de llamadas y trazas auditables. Evaluación de distintas estrategias de verificación sobre 59 tareas.
+- **[RAG sobre legislación argentina](https://github.com/lourdesMV/Proyecto-RAG)** — Recuperación y generación de respuestas con citas sobre un corpus de 282 normas argentinas. Comparación de BM25, embeddings BGE-M3 y reranking, con evaluación de respuestas y límites de contexto.
+- **[Telco Customer Churn](https://github.com/juanitaarsla/TD6-TP1)** — Predicción de abandono de clientes con Python y scikit-learn. Pipeline de preprocesamiento y regresión logística, validación cruzada estratificada y análisis del equilibrio entre recall, falsos positivos y costo para el negocio.
+- **[Detector de productos](https://github.com/lourdesMV/Detector-de-productos)** — Proyecto de visión por computadora con un dataset propio de siete clases, anotación de objetos en Roboflow y formato YOLOv8. Incluye notebook, pesos del modelo y un video de tracking.
+
+#### Algoritmos, optimización y visualización
+
+- **[GAP: logística de ThunderPack](https://github.com/lourdesMV/GAP)** — Heurísticas constructivas, búsqueda local y Simulated Annealing en C++ para el Problema de Asignación Generalizada aplicado a logística de depósitos.
+- **[Curvas de Bézier](https://github.com/lourdesMV/TP2-Metodos-Computacionales)** — Ajuste por cuadrados mínimos e implementación de descenso por gradiente y método de Newton con Python y NumPy.
+- **[Seam Carving](https://github.com/lourdesMV/Seam-Carving)** — Redimensionado de imágenes consciente del contenido, comparando fuerza bruta, backtracking y programación dinámica en C++.
+- **[La historia que no debemos olvidar](https://github.com/lourdesMV/TP-FINAL_VISUA)** — Visualización de datos tipo scrollytelling sobre el Holocausto y la Segunda Guerra Mundial, con HTML, CSS, JavaScript y D3.js. [Ver sitio](https://francescadiiuorio.github.io/TP-FINAL_VISUA/).
